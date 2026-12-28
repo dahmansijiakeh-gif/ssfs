@@ -1,12 +1,15 @@
-export default {
-  async fetch(request) {
-    const targetUrl = "https://www.meituan.com/";
-    const url = new URL(request.url);
-    const proxyUrl = targetUrl + url.pathname + url.search;
-    return fetch(proxyUrl, {
-      headers: request.headers,
-      method: request.method,
-      body: request.body
-    });
-  }
-};
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美团网</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+        iframe { width: 100%; height: 100%; border: none; }
+    </style>
+</head>
+<body>
+    <iframe src="https://meituan.com"></iframe>
+</body>
+</html>
