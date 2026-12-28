@@ -1,0 +1,12 @@
+export default {
+  async fetch(request) {
+    const targetUrl = "https://www.meituan.com/";
+    const url = new URL(request.url);
+    const proxyUrl = targetUrl + url.pathname + url.search;
+    return fetch(proxyUrl, {
+      headers: request.headers,
+      method: request.method,
+      body: request.body
+    });
+  }
+};
